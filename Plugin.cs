@@ -39,7 +39,7 @@ public class Plugin : BaseUnityPlugin
             if (isDebug.Value)
                 Logger.LogDebug($" {count}");
 
-            count += additionalSlots.Value;
+            count = additionalSlots.Value;
         }
     }
 }
